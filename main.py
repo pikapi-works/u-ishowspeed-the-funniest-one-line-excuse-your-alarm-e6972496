@@ -10,6 +10,10 @@ words. Deterministic single line, English, under the cap.
 """
 import os
 
+# Revision pass: nine snoozes, not "many" — an alarm clock keeps
+# count the way employees keep receipts. The wall throw is the
+# brief's own image, kept; the dignity verdict replaces an earlier
+# battery joke, which blamed hardware instead of the relationship.
 ENTRY = (
     "I did ring at 7. You snoozed me nine times, called me names, and "
     "threw me at the wall — at some point a clock has to respect itself."
